@@ -1,0 +1,50 @@
+{
+  "minutes": {
+    "work": 30,
+    "short_break": 5,
+    "long_break": 15,
+    "pause_max": 2
+  },
+  "categories": [
+    "Ish",
+    "Dars",
+    "Hobbi",
+    "Shaxsiy",
+    "O'yin"
+  ],
+  "auto": {
+    "Ish": [
+      "Claude",
+      "ChatGPT",
+      "Codex",
+      "Premiere Pro",
+      "After Effects",
+      "Photoshop",
+      "Media Encoder",
+      "VS Code",
+      "Remotion"
+    ]
+  },
+  "always": {
+    "pythonw": "Ish",
+    "Explorer": "Ish",
+    "Photos": "Ish",
+    "Telegram": "Ish",
+    "SnippingTool": "Ish"
+  },
+  "games": [],
+  "calls": {
+    "processes": [
+      "CptHost.exe"
+    ],
+    "titles": [
+      "Zoom Meeting",
+      "Zoom Workplace - Meeting",
+      "Meet - ",
+      "Meet – ",
+      "Google Meet",
+      "| Microsoft Teams",
+      "Teams Meeting"
+    ]
+  }
+}

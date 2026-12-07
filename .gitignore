@@ -1,0 +1,24 @@
+# Secrets and personal data (never publish)
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.log
+
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private notes and tooling
+.claude/
+graphify-out/
+.graphifyignore
+CLAUDE.md
+HOLAT.md
+REJA.md
+namuna/
+tools/ovozli_sinov.py

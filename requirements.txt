@@ -1,0 +1,8 @@
+PySide6-Essentials>=6.12
+opencv-python>=5.0
+mediapipe>=1.2
+numpy>=2.0
+psutil>=7.0
+pynput>=1.8
+pywin32>=310
+pytest>=9.0
